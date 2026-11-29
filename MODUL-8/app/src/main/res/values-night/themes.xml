@@ -1,0 +1,19 @@
+<?xml version="1.0" ?>
+<resources>
+    <style name="Base.Theme.Modul8" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorOnSurfaceVariant">@color/muted</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="colorOutlineVariant">@color/outline</item>
+        <item name="android:colorBackground">@color/page</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="colorError">@color/danger</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#123744</item>
+        <item name="android:navigationBarColor">@color/page</item>
+    </style>
+    <style name="Theme.Modul8" parent="Base.Theme.Modul8"/>
+</resources>

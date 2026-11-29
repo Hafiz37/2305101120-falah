@@ -1,0 +1,44 @@
+<?xml version="1.0" ?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Campus Connect</string>
+    <string name="eyebrow">MODUL 08  /  WEB SERVICE</string>
+    <string name="hero_title">Satu ruang.
+Semua terhubung.</string>
+    <string name="hero_subtitle">Kelola data mahasiswa, langsung dari server.</string>
+    <string name="directory">Direktori mahasiswa</string>
+    <string name="directory_subtitle">Kenali, kelola, dan terus terhubung.</string>
+    <string name="add_student">Tambah mahasiswa</string>
+    <string name="fetch">Ambil data</string>
+    <string name="empty_title">Mulai koneksi pertamamu</string>
+    <string name="empty_body">Belum ada mahasiswa. Tambahkan data pertama melalui tombol di bawah.</string>
+    <string name="not_loaded_title">Direktori belum dimuat</string>
+    <string name="not_loaded_body">Tekan Ambil data untuk menghubungkan aplikasi ke server.</string>
+    <string name="loading">Menghubungkan ke server…</string>
+    <string name="connected">Terhubung • data terbaru</string>
+    <string name="ready">Siap terhubung ke server</string>
+    <!-- Bahasa Indonesia memakai bentuk kata yang sama untuk semua jumlah. -->
+    <string name="count" tools:ignore="PluralsCandidate">%1$d mahasiswa</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Hapus</string>
+    <string name="name">Nama lengkap</string>
+    <string name="nim">NIM</string>
+    <string name="prodi">Program studi</string>
+    <string name="age">Usia</string>
+    <string name="send">Kirim data</string>
+    <string name="save">Simpan perubahan</string>
+    <string name="cancel">Batal</string>
+    <string name="edit_title">Edit mahasiswa</string>
+    <string name="form_hint">Lengkapi profil mahasiswa. Data disimpan di server.</string>
+    <string name="delete_title">Hapus mahasiswa?</string>
+    <string name="delete_message">Data %1$s akan dihapus dari server. Tindakan ini tidak dapat dibatalkan.</string>
+    <string name="required">Wajib diisi, maksimal 100 karakter</string>
+    <string name="invalid_nim">NIM harus berisi 5–20 digit angka</string>
+    <string name="invalid_age">Usia harus antara 1–120 tahun</string>
+    <string name="network_error">Server tidak dapat dijangkau. Pastikan server aktif dan alamat IP benar, lalu coba lagi.</string>
+    <string name="invalid_response">Respons server tidak valid. Silakan coba lagi.</string>
+    <string name="http_error">Permintaan gagal (HTTP %1$d).</string>
+    <string name="student_meta" tools:ignore="PluralsCandidate">%1$s • %2$d tahun</string>
+    <string name="nim_label">NIM %1$s</string>
+    <string name="empty_symbol" translatable="false">◎</string>
+    <string name="brand">CAMPUS CONNECT</string>
+</resources>

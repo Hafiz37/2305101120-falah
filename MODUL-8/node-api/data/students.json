@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1aed5c1f-a02c-4633-9696-737e419b4d76",
+    "name": "Yoka",
+    "nim": "23051064",
+    "prodi": "Hukum",
+    "age": 22
+  },
+  {
+    "id": "d0cabeac-625b-4ce0-b22b-e87e35f335bf",
+    "name": "Ichiro",
+    "nim": "23101194",
+    "prodi": "Design Interior",
+    "age": 22
+  },
+  {
+    "id": "293025c7-f4fb-4568-8e2d-7aa1878c5757",
+    "name": "Gopal",
+    "nim": "2305101016",
+    "prodi": "Management Pajak",
+    "age": 20
+  },
+  {
+    "id": "4f489eb8-e678-40e0-8215-41cd40deecf4",
+    "name": "Muhammad Hafiz Falah",
+    "nim": "2305101120",
+    "prodi": "Telnik Informatika",
+    "age": 21
+  }
+]

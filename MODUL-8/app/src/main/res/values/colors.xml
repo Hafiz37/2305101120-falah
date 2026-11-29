@@ -1,0 +1,12 @@
+<?xml version="1.0" ?>
+<resources>
+    <color name="primary">#087F78</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="page">#F3F6F8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#162C3B</color>
+    <color name="muted">#5B6F7B</color>
+    <color name="outline">#DDE7EA</color>
+    <color name="soft">#E1F2EE</color>
+    <color name="danger">#BA3947</color>
+</resources>
