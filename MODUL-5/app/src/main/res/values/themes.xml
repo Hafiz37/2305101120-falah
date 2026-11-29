@@ -1,0 +1,11 @@
+<resources>
+    <style name="Base.Theme.Modul5" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+    <style name="Theme.Modul5" parent="Base.Theme.Modul5" />
+</resources>
