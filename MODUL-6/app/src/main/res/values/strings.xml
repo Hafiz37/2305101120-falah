@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Ruang Catatan</string>
+    <string name="brand">ruang. / catatan</string>
+    <string name="first_step">01 / DAFTAR CATATAN</string>
+    <string name="second_step">02 / FORM CATATAN</string>
+    <string name="first_title">Ide kecil.\nCerita berarti.</string>
+    <string name="first_intro">Simpan ide, tugas, dan hal yang ingin kamu ingat. Semua catatan tersimpan di perangkat ini.</string>
+    <string name="first_badge">MODUL 06  •  FRAGMENT JAVA</string>
+    <string name="first_heading">Catatan kamu</string>
+    <string name="first_button">+ Tambah catatan</string>
+    <string name="note_count">Catatan tersimpan: %1$d</string>
+    <string name="empty_title">Ruang untuk ide pertamamu</string>
+    <string name="empty_body">Belum ada catatan. Tekan Tambah catatan untuk mulai menulis.</string>
+    <string name="add_title">Tulis cerita\nbarumu.</string>
+    <string name="edit_title">Rapikan\nceritamu.</string>
+    <string name="form_intro">Isi judul dan catatan, lalu simpan. Gunakan Batal atau Back untuk kembali tanpa menyimpan perubahan.</string>
+    <string name="title_hint">Judul catatan</string>
+    <string name="body_hint">Isi catatan</string>
+    <string name="save">Simpan catatan</string>
+    <string name="cancel">Batal</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Hapus</string>
+    <string name="delete_title">Hapus catatan?</string>
+    <string name="delete_message">Catatan “%1$s” akan dihapus permanen dari perangkat ini.</string>
+    <string name="saved">Catatan berhasil disimpan</string>
+    <string name="deleted">Catatan berhasil dihapus</string>
+    <string name="title_required">Judul wajib diisi</string>
+    <string name="body_required">Isi catatan wajib diisi</string>
+    <string name="note_missing">Catatan sudah tidak tersedia</string>
+    <string name="database_error">Data belum dapat diakses. Silakan coba lagi.</string>
+</resources>

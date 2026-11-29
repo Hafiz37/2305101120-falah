@@ -1,0 +1,12 @@
+<resources>
+    <color name="background">#101D19</color>
+    <color name="surface">#1B2D26</color>
+    <color name="text">#E8F0E8</color>
+    <color name="muted">#B6C7BB</color>
+    <color name="primary">#AFD9BB</color>
+    <color name="on_primary">#143B2C</color>
+    <color name="soft">#293D32</color>
+    <color name="hero_start">#1B3E32</color>
+    <color name="hero_end">#2D614D</color>
+    <color name="accent">#EDCDA3</color>
+</resources>
